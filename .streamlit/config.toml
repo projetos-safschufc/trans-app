@@ -1,0 +1,20 @@
+[server]
+# Configurações do servidor
+port = 8518
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+# Desabilitar file watcher para evitar erro de paths
+fileWatcherType = "none"
+
+[theme]
+# Tema personalizado
+primaryColor = "#8DC848"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+
+[browser]
+# Configurações do navegador
+gatherUsageStats = false
